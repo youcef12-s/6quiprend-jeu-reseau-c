@@ -1,0 +1,17 @@
+# C compiled files
+*.o
+*.out
+*.a
+*.so
+bin/
+
+# IDE
+.idea/
+.vscode/
+*.cbp
+*.depend
+*.layout
+
+# OS
+.DS_Store
+Thumbs.db

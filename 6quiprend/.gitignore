@@ -1,0 +1,10 @@
+build/
+dist/
+stats/out/*
+*.o
+*.out
+*.log
+*.csv
+*.pdf
+.DS_Store
+.vscode/*
